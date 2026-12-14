@@ -93,7 +93,7 @@ Nexora
 <a href="https://github.com/Prof-chaos-5/SHL_Recommender">
 SHL Recommender
 </a>
-<br/>BM25 retrieval API · memory <b>900 → 210 MB</b>, Recall@10 &gt; 0.75<br/>
+<br/>Assessment Recommendation Agent · FastAPI · Groq · BM25 Search <br/>
 <a href="https://shl-recommender-k7yn.onrender.com/docs#/">🔗 Live API</a>
 </td>
 <td width="50%" align="center">
