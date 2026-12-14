@@ -78,7 +78,7 @@
 <a href="https://github.com/Prof-chaos-5/GhostReveal">
 Ghost Reveal
 </a>
-<br/>EfficientNetV2-B3 in TensorFlow · <b>96.9% acc, 0.973 AUC</b> · Grad-CAM<br/>
+<br/>AI-Generated Image Detector with Grad-CAM · EfficientNetV2-B3 · FFT & PyTorch<br/>
 <a href="https://ghost-reveal-v1.vercel.app/">🔗 Live demo</a>
 </td>
 <td width="50%" align="center">
