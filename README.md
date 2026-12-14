@@ -97,10 +97,10 @@ SHL Recommender
 <a href="https://shl-recommender-k7yn.onrender.com/docs#/">🔗 Live API</a>
 </td>
 <td width="50%" align="center">
-<a href="https://github.com/Prof-chaos-5/OCR-APP">
-OCR App
+<a href="https://github.com/Prof-chaos-5/Monetra.git">
+Monetra
 </a>
-<br/>OCR with Qwen-VL · Gradio · OpenCV preprocessing
+<br/>Personal Finance & AI Budgeting App · Spring Boot · PostgreSQL · Next.js · Groq
 </td>
 </tr>
 </table>
