@@ -85,7 +85,7 @@ Ghost Reveal
 <a href="https://github.com/Prof-chaos-5/Nexora">
 Nexora
 </a>
-<br/>Multi-agent career platform · Next.js + Vertex AI · 🏆 <b>Top 10, GenAI Exchange</b>
+<br/>Multi-agent career platform · Next.js + Vertex AI · 🏆 <b>Top 10 @ Google Cloud GenAI Exchange Hackathon</b>
 </td>
 </tr>
 <tr>
